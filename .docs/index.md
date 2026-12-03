@@ -1,6 +1,6 @@
 ## HomeMatic / Homematic IP Device Firmware Archive
 
-_last generated: 03.12.2026, 12:48:24 UTC_ ([GitHub](https://github.com/ediminator/homematicip-hcu))
+_last generated: 03.12.2026, 16:49:18 UTC_ ([GitHub](https://github.com/ediminator/homematicip-hcu))
 
 <details open><summary>HmIP</summary>
 
@@ -40,6 +40,7 @@ _last generated: 03.12.2026, 12:48:24 UTC_ ([GitHub](https://github.com/ediminat
 | HmIP-DSD-PCB | [V1.0.6](changelogs/changelog_HmIP-DSD-PCB_update_V1_0_6_190927.md) | 3.49.14 / 2.49.14 | [HmIP-DSD-PCB_update_V1_0_6_190927.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP-DSD-PCB_update_V1_0_6_190927.tgz) | `9028eb8803f5faf08f219a6cdfdd99cdb91f841121cf5617a06f2741283b11b7` |
 | HmIP-E27 | [V1.0.28](changelogs/changelog_HmIP-E27_update_V1_0_28_260305.md) | 3.0.0 | [HmIP-E27_update_V1_0_28_260305.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP-E27_update_V1_0_28_260305.tgz) | `fe055058ceaf002ee0535d44466c694bde6cdac0011899c876c13a601381d4df` |
 | HmIP-ESI | [V1.6.6](changelogs/changelog_HmIP-ESI_update_V1_6_6_250228.md) | 3.73.9 | [HmIP-ESI_update_V1_6_6_250228.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP-ESI_update_V1_6_6_250228.tgz) | `52d7ba00cb476ecc6464db1cd4e0f2caec74ffea7fc918ccbb18248855939a5e` |
+| HmIP-ESI-I | [V1.0.22](changelogs/changelog_HmIP-ESI-I_update_V1_0_22_261127.md) | 3.89.5 | [HmIP-ESI-I_update_V1_0_22_261127.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP-ESI-I_update_V1_0_22_261127.tgz) | `ad3ac1ed2fa5197223dc93e3339a7e5931e181b968325cbf95779500ed5d3907` |
 | HmIP-FAL230-C10 | [V2.4.6](changelogs/changelog_HmIP_FAL230_C10_update_2_4_6_230804.md) | 3.73.4 | [HmIP_FAL230_C10_update_2_4_6_230804.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP_FAL230_C10_update_2_4_6_230804.tgz) | `ac918fd69393f9d196c36b86dd6bb59feb34bd3f0ce96edaf65e90361cf3980b` |
 | HmIP-FAL230-C6 | [V2.4.6](changelogs/changelog_HmIP_FAL230_C6_update_2_4_6_230804.md) | 3.73.4 | [HmIP_FAL230_C6_update_2_4_6_230804.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP_FAL230_C6_update_2_4_6_230804.tgz) | `091bed53b46261378bfa32174cb770fe0b8b97bce152a362c1fd49e91ffe4ad1` |
 | HmIP-FAL24-C10 | [V2.6.0](changelogs/changelog_HmIP_FAL24_C10_update_2_6_0_260420.md) | 3.73.4 | [HmIP_FAL24_C10_update_2_6_0_260420.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP_FAL24_C10_update_2_6_0_260420.tgz) | `bc5f694d340410d4c105d6e779856aa9e29af131a6e28f2a258affe6e1c41110` |
