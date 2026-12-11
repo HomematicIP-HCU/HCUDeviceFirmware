@@ -1,6 +1,6 @@
 ## HomeMatic / Homematic IP Device Firmware Archive
 
-_last generated: 10.12.2026, 07:55:10 UTC_ ([GitHub](https://github.com/ediminator/homematicip-hcu))
+_last generated: 11.12.2026, 03:45:12 UTC_ ([GitHub](https://github.com/ediminator/homematicip-hcu))
 
 <details open><summary>HmIP</summary>
 
@@ -153,7 +153,7 @@ _last generated: 10.12.2026, 07:55:10 UTC_ ([GitHub](https://github.com/ediminat
 | HmIP-WGT-A | [V1.0.18](changelogs/changelog_HmIP-WGT-A-F_update_V1_0_18_260205.md) | 3.81.4 | [HmIP-WGT-A-F_update_V1_0_18_260205.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP-WGT-A-F_update_V1_0_18_260205.tgz) | `98394ed9facddbe90497bf26cc0148a020e9d6d86655629459ba24a72d1263b4` |
 | HmIP-WGTC | [V1.0.18](changelogs/changelog_HmIP-WGTC-F_update_V1_0_18_260205.md) | 3.81.4 | [HmIP-WGTC-F_update_V1_0_18_260205.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP-WGTC-F_update_V1_0_18_260205.tgz) | `df39a1833f467d06fe9f7a109aee98538d8641c6b6fa72cba1db95dfaa43c599` |
 | HmIP-WGTC-A | [V1.0.18](changelogs/changelog_HmIP-WGTC-A-F_update_V1_0_18_260205.md) | 3.81.4 | [HmIP-WGTC-A-F_update_V1_0_18_260205.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP-WGTC-A-F_update_V1_0_18_260205.tgz) | `526f03015d3fccb0b2cdd0828dfa48d02331ea34532576835927841ee68fa84d` |
-| HmIP-WHS2 | [V2.2.0](changelogs/changelog_HmIP-WHS2_update_V2_2_0_240125.md) | 3.65.3 | [HmIP-WHS2_update_V2_2_0_240125.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP-WHS2_update_V2_2_0_240125.tgz) | `14dff3ac3d2b3f9fa6ef3f7420253eef4653299041d57115292aa4bed5991294` |
+| HmIP-WHS2 | [V2.2.0](changelogs/changelog_HmIP-WHS2_update_V2_2_0_240125.md) | 3.65.3 | [HmIP-WHS2_update_V2_2_0_240125.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP-WHS2_update_V2_2_0_240125.tgz) | `5592ff6d4c767af0dc9918090be012a7cbca93c6da9df34cd9b5fb7bf62c9b45` |
 | HmIP-WKP | [V1.0.12](changelogs/changelog_HmIP-WKP_update_V1_0_12_230327.md) | 3.63.1 | [HmIP-WKP_update_V1_0_12_230327.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP-WKP_update_V1_0_12_230327.tgz) | `a7715ab1ea6c2e00b0d43f381fd85f9f3620ca479565a39ab488829806ecfc67` |
 | HmIP-WRC2 | [V1.18.2](changelogs/changelog_HmIP-WRC2_update_V1_18_2_230207.md) | 3.65.3 | [HmIP-WRC2_update_V1_18_2_230207.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP-WRC2_update_V1_18_2_230207.tgz) | `3a35fd8dafe0372ca17737e61cf4836cfd84285522eb0272a0f332cdd7fc826c` |
 | HmIP-WRC2-2 | [V2.8.8](changelogs/changelog_HmIP-WRC2-2_update_V2_8_8_250526.md) | 3.83.1 | [HmIP-WRC2-2_update_V2_8_8_250526.tgz](https://raw.githubusercontent.com/ediminator/homematicip-hcu/main/HmIP/HmIP-WRC2-2_update_V2_8_8_250526.tgz) | `4ea141c089252e19fe1f8d6f16ce52119d402e7e7d1ea589baa20b1414f879cb` |
