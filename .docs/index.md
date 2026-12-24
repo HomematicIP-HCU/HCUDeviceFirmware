@@ -1,6 +1,6 @@
 ## HomeMatic / Homematic IP Device Firmware Archive
 
-_last generated: 24.12.2026, 20:11:18 UTC_ ([GitHub](https://github.com/ediminator/homematicip-hcu))
+_last generated: 24.12.2026, 23:13:46 UTC_ ([GitHub](https://github.com/ediminator/homematicip-hcu))
 
 <details open><summary>HmIP</summary>
 
